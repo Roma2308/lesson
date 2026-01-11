@@ -1,0 +1,32 @@
+.flower-container {
+    margin: 50px 250px;
+}
+.flower-card {
+    display: flex;
+    width: 600px;
+    height: 300px;
+    box-shadow: 4px 4px 10px;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+.flower-info {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.flower-card img {
+    width: 200px;
+}
+.flower-info button {
+    background-color: aqua;
+    border: none;
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+}
+.flower-info a {
+    color: red;
+    font-weight: 700;
+}

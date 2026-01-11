@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 100px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.catalog h1{
+    text-align: center;
+}
+.catalog {
+    margin: 20px auto;
+}
